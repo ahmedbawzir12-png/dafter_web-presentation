@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import localFont from "next/font/local";
 import { getDictionary, getDirection } from "@/i18n";
 import "./globals.css";
@@ -26,6 +26,11 @@ const cairo = localFont({
 });
 
 const dict = getDictionary("ar");
+
+export const viewport: Viewport = {
+  colorScheme: "light",
+  themeColor: "#F8FAFC",
+};
 
 export const metadata: Metadata = {
   title: dict.meta.title,

@@ -1,5 +1,11 @@
 @import "tailwindcss";
 
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  color-scheme: light only;
+}
+
 @theme inline {
   --font-sans: var(--font-cairo), "Cairo", Tahoma, Arial, sans-serif;
   --color-brand-emerald: #10b981;
@@ -11,6 +17,9 @@
 @layer base {
   html {
     scroll-behavior: smooth;
+    color-scheme: light only;
+    background-color: #f8fafc;
+    color: #0f172a;
   }
 
   body {
