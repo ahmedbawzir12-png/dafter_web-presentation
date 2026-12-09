@@ -1,6 +1,7 @@
 import React from "react";
 import { CheckCircle2, Sparkles } from "lucide-react";
 import type { SiteDictionary } from "@/i18n";
+import { siteConfig } from "@/config/site";
 import { WhatsAppSubscribeButton, PlayStoreSlotButton } from "./StoreButtons";
 import { HeroPhonePreview } from "./HeroPhonePreview";
 
@@ -45,9 +46,11 @@ export function HeroSection({ dict }: HeroSectionProps) {
             />
           </div>
 
-          <p className="mt-3 text-xs font-medium text-slate-500">
-            {dict.hero.playStoreSoonHint}
-          </p>
+          {!siteConfig.playStoreUrl && (
+            <p className="mt-3 text-xs font-medium text-slate-500">
+              {dict.hero.playStoreSoonHint}
+            </p>
+          )}
 
           {/* Trust Pills */}
           <div className="mt-8 grid grid-cols-2 gap-3 sm:flex sm:flex-wrap sm:gap-4">

@@ -4,10 +4,12 @@ export const siteConfig = {
   packageId: "com.dafterapp.ledger",
 
   /**
-   * ضع رابط تطبيقك على Google Play هنا فور اعتماده ونشره
-   * Example: "https://play.google.com/store/apps/details?id=com.dafterapp.ledger"
+   * رابط التطبيق الرسمي على Google Play
    */
-  playStoreUrl: null as string | null,
+  playStoreUrl:
+    "https://play.google.com/store/apps/details?id=com.dafterapp.ledger" as
+      | string
+      | null,
 
   /**
    * رقم التواصل للاشتراك والدعم المباشر عبر واتساب
